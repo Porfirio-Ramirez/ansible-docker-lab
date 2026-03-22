@@ -1,0 +1,14 @@
+services:
+  node1:
+    build: .
+    container_name: node1
+    ports:
+      - "2224:22"
+      - "8081:80"
+
+  node2:
+    build: .
+    container_name: node2
+    ports:
+      - "2225:22"
+      - "8082:80"
